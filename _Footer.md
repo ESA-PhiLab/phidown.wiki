@@ -1,6 +1,3 @@
----
-
-# Φ-Down Footer
 
 **Φ-Down** — A Python library for streamlined access to Copernicus Data Space Ecosystem (CDSE) data.  
 
